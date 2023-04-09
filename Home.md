@@ -1,9 +1,10 @@
 # Welcome to the SyntheticLife wiki!
 
-## # [April 9, 2023]
 Here is where I try to explain everything that rolls around in my head related to Synthetic Actors and Virtual Worlds.
 
-Initially, I am going to talk about Reinforcement Learning as it pertains to some Bots in SL (yes pun intended).
+
+## [April 9, 2023]
+Initially, I am going to talk about Reinforcement Learning as it pertains to some Bots in SL (yes, pun intended).
 
 Issues:
 * Roles vs Skills
