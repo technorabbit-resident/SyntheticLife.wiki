@@ -22,3 +22,4 @@ Topics:
 
 ## [April 10, 2023]
 [https://www.geeksforgeeks.org/epsilon-greedy-algorithm-in-reinforcement-learning/](https://www.geeksforgeeks.org/epsilon-greedy-algorithm-in-reinforcement-learning/)
+[https://www.baeldung.com/cs/epsilon-greedy-q-learning](https://www.baeldung.com/cs/epsilon-greedy-q-learning)
