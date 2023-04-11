@@ -21,5 +21,8 @@ Topics:
 ![reedsy blog image of narrative arc: Exposition, rising action, climax, resolutions.](https://blog-cdn.reedsy.com/directories/admin/attachments/large_narrative-arc-432837.jpg)
 
 ## [April 10, 2023]
+I found a couple of articles that might help fix the code that ChatGPT wrote.
+
 [https://www.geeksforgeeks.org/epsilon-greedy-algorithm-in-reinforcement-learning/](https://www.geeksforgeeks.org/epsilon-greedy-algorithm-in-reinforcement-learning/)
+
 [https://www.baeldung.com/cs/epsilon-greedy-q-learning](https://www.baeldung.com/cs/epsilon-greedy-q-learning)
