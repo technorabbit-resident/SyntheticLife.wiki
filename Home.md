@@ -29,3 +29,7 @@ I found a couple of articles that might help fix the code that ChatGPT wrote.
 
 ## [April 11, 2023]
 [Generative Agents: Interactive Simulacra of Human Behavior](https://arxiv.org/pdf/2304.03442.pdf)
+
+## [April 12, 2023]
+[Wolfram Knowledge Plug-in](https://reference.wolfram.com/language/WolframClientForPython/)
+
