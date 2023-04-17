@@ -33,3 +33,6 @@ I found a couple of articles that might help fix the code that ChatGPT wrote.
 ## [April 12, 2023]
 [Wolfram Knowledge Plug-in](https://reference.wolfram.com/language/WolframClientForPython/)
 
+## [April 17, 2023]
+I read the Generative Agents paper it has an interesting discussion of storing memory fragments.
+![Generative-AI Figure 5](https://github.com/technorabbit-resident/SyntheticLife/blob/main/images/generative-ai-llm-001.png)
