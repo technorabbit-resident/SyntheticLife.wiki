@@ -36,3 +36,6 @@ I found a couple of articles that might help fix the code that ChatGPT wrote.
 ## [April 17, 2023]
 I read the Generative Agents paper it has an interesting discussion of storing memory fragments.
 ![Generative-AI Figure 5](https://github.com/technorabbit-resident/SyntheticLife/blob/main/images/generative-ai-llm-001.png)
+
+## [April 21, 2023]
+I've been spending the last few days with [AutoGPT](https://github.com/Significant-Gravitas/Auto-GPT) - it's been a wild ride so far!
