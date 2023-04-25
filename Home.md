@@ -41,4 +41,4 @@ I read the Generative Agents paper it has an interesting discussion of storing m
 I've been spending the last few days with [AutoGPT](https://github.com/Significant-Gravitas/Auto-GPT) - it's been a wild ride so far!
 
 ## [April 24, 2023]
-Camel: Role Based ChatGPT's talking to each other.  [www.camel-ai.org](https://github.com/lightaime/camel)
+Camel: Two Role-Based ChatGPT's talking to each other.  [www.camel-ai.org](https://github.com/lightaime/camel)
